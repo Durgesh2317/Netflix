@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; 
+}
+
+body{
+    background-color: black;
+}
+
+.main{
+    background-image: url(assets/images/bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 644px;
+    position: relative;
+}
+
+.main .box{
+    height: 644px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    opacity: 0.74;
+    background-color: black;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 70vw;
+    margin: auto;
+    height: 90px;
+}
+
+nav img{
+    width: 150px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button{
+    position: relative;
+    z-index: 10;
+}
+
+#lang-select.btn-down{
+    position: relative;
+    z-index: 333;
+}
+
+.hero{
+    font-family: 'Martel Sans', sans-serif; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100% - 92px);
+    flex-direction: column;
+    color: white;
+    position: relative;
+    padding: 0 30px;
+    gap: 20px;
+}
+
+.hero> :nth-child(1){
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2){
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+
+.hero> :nth-child(3){
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.separation{
+    height: 5px;
+    background: linear-gradient(to right, rgba(33, 13, 22, 1) 16%, rgba(184, 40, 105, 1), rgba(229, 9, 20, 1), rgba(184, 40, 105, 1), rgba(33, 13, 22, 1) 84%);
+    position: relative;
+    z-index: 20;
+}
+
+.btn{
+    padding: 7px 19px;
+    font-weight: 400;
+    color: white;
+    border-radius: 5px;
+    background-color: rgb(23, 20, 20);
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.btn-red{
+    background-color: rgb(248, 5, 5);
+    color: white;
+    padding: 12px 34px;
+    border: none;
+    font-size: 23px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.btn-red:hover{
+    background-color:  rgb(180, 9, 17);
+    transition: all 0.12s;
+}
+
+.hero-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.main input{
+    padding: 15px 11px;
+    width: 400px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid white;
+    background: rgb(23, 23, 23, 0.2);
+    color: white;
+}
+
+.btn-red-sm{
+    color: white;
+    background-color: rgb(229, 9, 20);
+    padding: 5px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+}
+
+.btn-red-sm:hover{
+    background-color:  rgb(180, 9, 17);
+    transition: all 0.12s;
+}
+
+.body{
+    display: flex;
+    flex-direction: column;
+    margin: 30px 100px;
+}
+
+.body h2{
+    color: white;
+}
+
+.dropdown{
+    display: flex;
+    gap:23px;
+    padding: 10px 0;
+}
+
+.btn-down{
+    padding: 7px 10px;
+    font-weight: 400;
+    color: white;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.btn-down:hover{
+    color: black;
+    background-color: white;
+}
+
+.slider{
+    width: 100%;
+}
+
+.posters{
+    display: flex;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: 0px;
+}
+
+.posters::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .posters {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+.posters img.left{
+    width: 23px;
+    color: white;
+    margin: 136px 0;
+    filter: invert(1);
+
+}
+
+.posters img.right{
+    width: 23px;
+    color: white;
+    margin: 136px 0;
+    filter: invert(1);
+}
+
+.posters img{
+    width: 200px;
+    margin: 10px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.posters img:hover{
+    transform: scale(1.1);
+}
+
+.cards{
+    display: flex;
+    box-sizing: border-box;
+    padding: 0 0;
+}
+
+.join{
+    display: flex;
+    flex-direction: column;
+    margin: 50px 30px;
+    gap: 8px;
+    padding: 24px 0;
+    color: white;
+}
+
+.join h3{
+    font-size: 1.5rem;
+}
+
+.box1{
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    padding: 22px 13px;
+    border-radius: 10px;
+    display: flex;
+    margin: 0px;
+    width: 701px;
+    height: 280px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box2{
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    padding: 22px 13px;
+    border-radius: 10px;
+    display: flex;
+    margin: 0px 10px;
+    width: 701px;
+    height: 280px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box3{
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    padding: 22px 13px;
+    border-radius: 10px;
+    display: flex;
+    margin: 0px;
+    width: 701px;
+    height: 280px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box4{
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    padding: 22px 13px;
+    border-radius: 10px;
+    display: flex;
+    margin: 0px 10px;
+    width: 731px;
+    height: 280px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faq h2{
+    font-size: 40px;
+}
+
+.faq{
+    background: black;
+    color: white;
+    padding: 5px 234px;
+}
+
+.faqbox{
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 24px;
+    font-size: 24px;
+    max-width: 60vw;
+    margin: 24px auto;
+    cursor: pointer;
+    transition: all 0.2s ease-out;
+}
+
+.faqbox:hover{
+    background-color: #414141;
+    color: white;
+}
+
+.ask{
+    margin-top: 35px;
+}
+
+.ask h3{
+    color: white;
+    text-align: center;
+}
+
+.extra-btn{
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.extra-btn input{
+    padding: 15px 11px;
+    width: 630px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid white;
+    background: rgb(23, 23, 23, 0.2);
+    color: white;
+}
+
+.footer{
+    margin-top: 75px;
+}
+
+.footer h3{
+    color: white;
+    margin-bottom: 30px;
+}
+
+.Box{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.Box1{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 15px;
+}
+
+.Box1 a{
+    font-size: 14px;
+    color: white;
+}
+
+.Box1 a:hover{
+    color: wheat;
+}
+
+.dropdown3{
+    margin-top: 50px;
+}
+
+.netflix{
+    color: white;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
